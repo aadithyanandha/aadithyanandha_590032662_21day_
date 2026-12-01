@@ -1,133 +1,29 @@
-# 🐍 Python 21-Day Challenge
+# 🐍 Python 21-Day Challenge — Completed (210/210 Problems)
 
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white)
-![Challenge](https://img.shields.io/badge/Challenge-21%20Days-orange?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-In%20Progress-green?style=for-the-badge)
-![University](https://img.shields.io/badge/UPES-Dehradun-red?style=for-the-badge)
-
-**A 21-day structured Python programming challenge assigned as part of the Computer Science curriculum.**
-
-*Student: Aadithya Nandha | SAP ID: 590032662 | UPES Dehradun*
-
-</div>
-
----
-
-## 📌 About This Repository
-
-This repository contains all my daily Python assignments and practice code for the **21-Day Python Challenge** assigned by my instructor at **UPES Dehradun**. Each day covers a new concept with code, notes, and outputs — submitted here for evaluation.
-
----
-
-## 🎯 Objectives
-
-- ✅ Complete daily Python assignments on time
-- ✅ Build a strong Python programming foundation
-- ✅ Write clean, readable, and well-commented code
-- ✅ Document learning progress publicly on GitHub
-- ✅ Submit all 21 days without missing a single one
-
----
+**Student:** Aadithya Nandha | **SAP ID:** 590032662 | **UPES Dehradun**
 
 ## 📅 Assignment Progress Tracker
 
-| Day | Topic | Status | File |
-|-----|-------|--------|------|
-| Day 01 | Python Basics & Setup | ✅ Done | [day01.py](./Day01/day01.py) |
-| Day 02 | Operators & Expressions | ✅ Done | [day02.py](./Day02/day02.py) |
-| Day 03 | Conditionals (if/elif/else) | ✅ Done | [day03.py](./Day03/day03.py) |
-| Day 04 | Loops (for / while) | 🔄 In Progress | [day04.py](./Day04/day04.py) |
-| Day 05 | Functions | ⏳ Upcoming | |
-| Day 06 | Lists & Tuples | ⏳ Upcoming | |
-| Day 07 | Dictionaries & Sets | ⏳ Upcoming | |
-| Day 08 | String Methods | ⏳ Upcoming | |
-| Day 09 | File Handling | ⏳ Upcoming | |
-| Day 10 | Error Handling (try/except) | ⏳ Upcoming | |
-| Day 11 | List Comprehensions | ⏳ Upcoming | |
-| Day 12 | Modules & Imports | ⏳ Upcoming | |
-| Day 13 | OOP I — Classes & Objects | ⏳ Upcoming | |
-| Day 14 | OOP II — Inheritance | ⏳ Upcoming | |
-| Day 15 | Working with APIs | ⏳ Upcoming | |
-| Day 16 | Data with Pandas | ⏳ Upcoming | |
-| Day 17 | Data Visualization | ⏳ Upcoming | |
-| Day 18 | Assignment Project I | ⏳ Upcoming | |
-| Day 19 | Assignment Project II | ⏳ Upcoming | |
-| Day 20 | Assignment Project III | ⏳ Upcoming | |
-| Day 21 | Final Review & Submission | ⏳ Upcoming | |
-
----
-
-## 📁 Repository Structure
-
-```
-aadithyanandha_590032662_21day_/
-│
-├── README.md
-├── Day01/
-│   ├── day01.py
-│   └── notes.md
-├── Day02/
-│   ├── day02.py
-│   └── notes.md
-├── Day03/
-│   └── ...
-└── ...
-```
-
----
-
-## 🛠️ Tools & Environment
-
-- **Language:** Python 3.x
-- **Editor:** Visual Studio Code
-- **Version Control:** Git & GitHub
-- **Notebook:** Jupyter Notebook (.ipynb)
-- **OS:** macOS (Apple M-series)
-- **Virtual Environment:** venv
-
----
-
-## 🚀 How to Run
-
-1. Clone the repository
-```bash
-git clone https://github.com/aadithyanandha/aadithyanandha_590032662_21day_.git
-```
-
-2. Navigate into any day's folder
-```bash
-cd Day01
-```
-
-3. Run the Python file
-```bash
-python day01.py
-```
-
----
-
-## 🙋‍♂️ Student Details
-
-| Field | Details |
-|-------|---------|
-| **Name** | Aadithya Nandha |
-| **SAP ID** | 590032662 |
-| **University** | UPES Dehradun |
-| **Program** | B.Tech Computer Science |
-| **GitHub** | [@aadithyanandha](https://github.com/aadithyanandha) |
-
----
-
-## 📝 Instructor Notes Section
-
-> *This section is reserved for instructor feedback and evaluation notes.*
-
----
-
-<div align="center">
-
-**Submitted as part of the 21-Day Python Challenge | UPES Dehradun**
-
-</div>
+| Day | Topic | Status | Notebook |
+| :--- | :--- | :--- | :--- |
+| Day 01 | Python Basics | ✅ Done | [DAY01.ipynb](./DAY01.ipynb) |
+| Day 02 | String Methods & Slicing | ✅ Done | [DAY02.ipynb](./DAY02.ipynb) |
+| Day 03 | Numbers & Math Operators | ✅ Done | [DAY03.ipynb](./DAY03.ipynb) |
+| Day 04 | Lists, Tuples & Sets | ✅ Done | [DAY04.ipynb](./DAY04.ipynb) |
+| Day 05 | Dictionaries | ✅ Done | [DAY05.ipynb](./DAY05.ipynb) |
+| Day 06 | Conditional Statements | ✅ Done | [DAY06.ipynb](./DAY06.ipynb) |
+| Day 07 | For Loops | ✅ Done | [DAY07.ipynb](./DAY07.ipynb) |
+| Day 08 | While Loops | ✅ Done | [DAY08.ipynb](./DAY08.ipynb) |
+| Day 09 | Functions & Arguments | ✅ Done | [DAY09.ipynb](./DAY09.ipynb) |
+| Day 10 | Lambda, Map, Filter & Recursion | ✅ Done | [DAY10.ipynb](./DAY10.ipynb) |
+| Day 11 | Comprehensions & Iterators | ✅ Done | [DAY11.ipynb](./DAY11.ipynb) |
+| Day 12 | File Handling & Pathlib | ✅ Done | [DAY12.ipynb](./DAY12.ipynb) |
+| Day 13 | Exception Handling | ✅ Done | [DAY13.ipynb](./DAY13.ipynb) |
+| Day 14 | Standard Modules & Regular Expressions | ✅ Done | [DAY14.ipynb](./DAY14.ipynb) |
+| Day 15 | OOP I: Classes & Objects | ✅ Done | [DAY15.ipynb](./DAY15.ipynb) |
+| Day 16 | OOP II: Inheritance, Encapsulation & Polymorphism | ✅ Done | [DAY16.ipynb](./DAY16.ipynb) |
+| Day 17 | NumPy I: Arrays, Indexing & Reshaping | ✅ Done | [DAY17.ipynb](./DAY17.ipynb) |
+| Day 18 | NumPy II: Broadcasting, Masks & Linear Algebra | ✅ Done | [DAY18.ipynb](./DAY18.ipynb) |
+| Day 19 | Pandas I: Series, DataFrames & Cleaning | ✅ Done | [DAY19.ipynb](./DAY19.ipynb) |
+| Day 20 | Pandas II: GroupBy, Merging & Exploratory Data Analysis | ✅ Done | [DAY20.ipynb](./DAY20.ipynb) |
+| Day 21 | Capstone: Visualisation & AI/ML Dataset Readiness | ✅ Done | [DAY21.ipynb](./DAY21.ipynb) |
